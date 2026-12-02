@@ -1,0 +1,26 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+chroma_db/
+.cache/
+.ipynb_checkpoints/
+.DS_Store
+cat >> .gitignore <<'EOF'
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated databases
+chroma_db/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Secrets and local environment
+.env
+.env.*
+EOF

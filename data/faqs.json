@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery usually takes 3 to 5 business days."
+  },
+  {
+    "question": "Can I track my order?",
+    "answer": "Yes. You can track your order using the tracking link available in the My Orders section."
+  },
+  {
+    "question": "What is the return policy?",
+    "answer": "Products can be returned within 7 days of delivery if they are unused and in their original packaging."
+  },
+  {
+    "question": "How can I request a refund?",
+    "answer": "You can request a refund by visiting My Orders, selecting the product, and clicking Request Refund."
+  },
+  {
+    "question": "How long do refunds take?",
+    "answer": "Refunds are generally processed within 5 to 7 business days after approval."
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "answer": "We accept credit cards, debit cards, UPI, net banking, and cash on delivery."
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes. You can cancel your order before it is shipped through the My Orders section."
+  },
+  {
+    "question": "What happens if my order is damaged?",
+    "answer": "If your product arrives damaged, contact customer support within 48 hours of delivery with photographs."
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Yes. Cash on delivery is available for eligible delivery locations."
+  },
+  {
+    "question": "Can I exchange a product?",
+    "answer": "Product exchanges are allowed within 7 days of delivery for eligible products."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can contact customer support through the Help and Support section of our website."
+  },
+  {
+    "question": "Can I change my delivery address?",
+    "answer": "You can update your delivery address before your order is shipped by visiting My Orders."
+  }
+]
